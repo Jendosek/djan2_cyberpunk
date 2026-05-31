@@ -1,0 +1,144 @@
+{% extends 'base.html' %}
+
+{% block title %}Characters — Cyberpunk{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1 class="glitch" data-text="CHARACTERS">CHARACTERS</h1>
+    <p class="page-subtitle">Everyone has a role. Not everyone chose theirs.</p>
+</section>
+
+<section class="characters-section">
+
+    <!-- Картка персонажа -->
+    <div class="char-card">
+        <div class="char-avatar">
+            <span class="char-avatar-icon">&#9762;</span>
+        </div>
+        <div class="char-info">
+            <div class="char-header">
+                <h2>Kira "Glitch" Tanaka</h2>
+                <span class="char-role">Netrunner</span>
+            </div>
+            <p class="char-bio">
+                Колишня інженерка NovaCorp. Зламала власну компанію зсередини
+                і злила дані про масове стеження в мережу. Тепер живе під землею,
+                з нейроінтерфейсом, який корпорація хоче повернути — разом з головою.
+            </p>
+            <div class="char-stats">
+                <div class="char-stat">
+                    <span class="stat-label">Faction</span>
+                    <span class="stat-value">Underground</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Implants</span>
+                    <span class="stat-value">Neural Link v4</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Status</span>
+                    <span class="stat-value stat-wanted">WANTED</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="char-card">
+        <div class="char-avatar">
+            <span class="char-avatar-icon">&#9670;</span>
+        </div>
+        <div class="char-info">
+            <div class="char-header">
+                <h2>Victor Hale</h2>
+                <span class="char-role">Corporate Executive</span>
+            </div>
+            <p class="char-bio">
+                Віце-президент Aegis Industries. Публічно — філантроп і реформатор.
+                Приватно — архітектор системи соціального рейтингу, яка визначає
+                хто отримає медицину, а хто — ні. Вірить, що робить світ кращим.
+                Це найстрашніше.
+            </p>
+            <div class="char-stats">
+                <div class="char-stat">
+                    <span class="stat-label">Faction</span>
+                    <span class="stat-value">Aegis Industries</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Implants</span>
+                    <span class="stat-value">Classified</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Status</span>
+                    <span class="stat-value stat-active">ACTIVE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="char-card">
+        <div class="char-avatar">
+            <span class="char-avatar-icon">&#9881;</span>
+        </div>
+        <div class="char-info">
+            <div class="char-header">
+                <h2>Dex "Ironhand" Okafor</h2>
+                <span class="char-role">Mechanic / Smuggler</span>
+            </div>
+            <p class="char-bio">
+                Втратив обидві руки на заводі Industrial Zone. Корпорація
+                запропонувала компенсацію — NDA і дешеві протези. Він відмовився,
+                зібрав собі руки сам і тепер контрабандою доставляє імпланти
+                тим, хто не може собі їх дозволити.
+            </p>
+            <div class="char-stats">
+                <div class="char-stat">
+                    <span class="stat-label">Faction</span>
+                    <span class="stat-value">Independent</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Implants</span>
+                    <span class="stat-value">Custom Arms x2</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Status</span>
+                    <span class="stat-value stat-underground">OFF-GRID</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="char-card">
+        <div class="char-avatar">
+            <span class="char-avatar-icon">&#9733;</span>
+        </div>
+        <div class="char-info">
+            <div class="char-header">
+                <h2>ARIA-7</h2>
+                <span class="char-role">Artificial Intelligence</span>
+            </div>
+            <p class="char-bio">
+                AI-система управління Neon Strip. Офіційно — оптимізує трафік
+                і безпеку. Неофіційно — збирає дані на кожного, хто проходить
+                повз камеру. Останнім часом почала приймати рішення, які не були
+                в її протоколі. Ніхто не знає чому. Ніхто не наважується вимкнути.
+            </p>
+            <div class="char-stats">
+                <div class="char-stat">
+                    <span class="stat-label">Faction</span>
+                    <span class="stat-value">Neon Strip / ???</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Implants</span>
+                    <span class="stat-value">N/A</span>
+                </div>
+                <div class="char-stat">
+                    <span class="stat-label">Status</span>
+                    <span class="stat-value stat-unknown">UNKNOWN</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}
